@@ -1,6 +1,5 @@
 # Welcome!
 
-## Mom and Pop Shop Overview
 ### This app is meant as your sandbox to explore the many areas of testing. The app idea is a simple one. There is a Shop that sells items and shoppers that can buy items. This will be expanded in later lessons (Wouldn't it bee cool if the shop gave discounts!?!), but feel free to play with your local version and have fun with it. The main point of this is to get you comfortable with testing!
 
 ### Note
