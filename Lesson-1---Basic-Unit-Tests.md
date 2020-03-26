@@ -66,3 +66,26 @@ Lets break down the first test:
         assertThat(items[Item.Cards]).isEqualTo(3)
     }```
 
+First we want to make sure we know what our baseline is. So at the beginning of the test, we make sure the shop has no items. This will allow us to keep track of the inventory state in case we need to debug later. Next we call `stockItems` passing in 3. This is the method we are testing. The rest of the code is here to check and make sure we get what we expected from calling `stockItems`.
+
+Now lets look at testing multiple calls to `stockItems`:
+
+```@Test
+    fun testRestockInventory_secondStock_stockIsHigher() {
+        shop.stockItems(3)
+        shop.stockItems(5)
+        val items = shop.storeItems
+        assertThat(items.size).isEqualTo(6)
+        assertThat(items[Item.Eggs]).isEqualTo(5)
+        assertThat(items[Item.Bread]).isEqualTo(5)
+        assertThat(items[Item.DogTreat]).isEqualTo(5)
+        assertThat(items[Item.DogCollar]).isEqualTo(5)
+        assertThat(items[Item.Marbles]).isEqualTo(5)
+        assertThat(items[Item.Cards]).isEqualTo(5)
+    }```
+
+Since we already have a test that checks initially stocking the inventory, we don't need to test the beginning. Our previous test would fail if the functionality of initially stocking was incorrect. We want to make sure a test will fail based on the functionality we are currently testing (multiple calls). After we make a second call to `stockItems`, we then do our normal test check based on what we expect our results to be.
+
+## Next Steps
+
+Try and fill out tests for the function `buyItem`. The solutions are there is you get stuck. What other tests could you write?
