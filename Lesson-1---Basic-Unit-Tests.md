@@ -37,3 +37,4 @@ This is the representation of a shopper. An initial amount of money can be passe
 **buyItem**(Item) - adds the passed in item to the shoppers items, and reduces the cash amount by the item's cost
 
 # The Tests!
+For solutions view `ShopTestSolution.kt`
