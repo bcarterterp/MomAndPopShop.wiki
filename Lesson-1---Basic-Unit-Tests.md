@@ -2,8 +2,11 @@ Branch: master
 
 # Testing Overview
 
-## What Is A Unit Test
+## What Is A Unit Test?
 A unit test is a one test built around one specific functionality of an object. There are two other types of test (Integration Tests and UI Tests), but these will be shown at a later time. Unit tests are light weight and fast. If written correctly can build confidence in code and make development faster while being safe!
+
+## What Are Good Things To Test?
+Great candidates for unit tests are business logic. For example, not letting a user purchase an item if they don't have enough money. That is something we can (and will!) build a test around. Some things that aren't a great candidate for unit tests are: API calls, visual requirements, framework specific functionality (Android notification for example), etc. Writing a unit test should be quick to set up, quick to run, and quick to change! Because as we all know, requirements can change at any moment!
 
 
 # Code Overview
