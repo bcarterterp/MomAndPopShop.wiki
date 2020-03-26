@@ -1,5 +1,11 @@
 Branch: master
 
+# Testing Overview
+
+## What Is A Unit Test
+A unit test is a one test built around one specific functionality of an object. There are two other types of test (Integration Tests and UI Tests), but these will be shown at a later time. Unit tests are light weight and fast. If written correctly can build confidence in code and make development faster while being safe!
+
+
 # Code Overview
 
 ## Items.kt
@@ -24,5 +30,7 @@ This is the representation of a shopper. An initial amount of money can be passe
 
 **cash** - Int - the amount of money a user has
 
-#### Methods:\n
+### Methods:\n
 **buyItem**(Item) - adds the passed in item to the shoppers items, and reduces the cash amount by the item's cost
+
+# The Tests!
