@@ -1,4 +1,4 @@
-Branch: master
+Branch: unit-tests/lesson-one-the-basics
 
 # Testing Overview
 
@@ -82,7 +82,8 @@ Now lets look at testing multiple calls to `stockItems`:
         assertThat(items[Item.DogCollar]).isEqualTo(5)
         assertThat(items[Item.Marbles]).isEqualTo(5)
         assertThat(items[Item.Cards]).isEqualTo(5)
-    }```
+    }
+```
 
 Since we already have a test that checks initially stocking the inventory, we don't need to test the beginning. Our previous test would fail if the functionality of initially stocking was incorrect. We want to make sure a test will fail based on the functionality we are currently testing (multiple calls). After we make a second call to `stockItems`, we then do our normal test check based on what we expect our results to be.
 
