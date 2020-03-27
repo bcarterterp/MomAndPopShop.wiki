@@ -8,10 +8,6 @@ Note: This repo is meant to help with learning how to test on Android. While som
 * Some familiarity with writing code
 * Some knowledge of the Android Framework (or at lease someone to guide you)
 
-### Lessons
-[Lesson 1 - Basic Unit Tests](https://github.com/bcarterterp/MomAndPopShop/wiki/Lesson-1---Basic-Unit-Tests)
-
-
 ## Helpful Tips
 * Unit Tests are found in the directory `MomAndPopShop/app/sorce/test`.
 * Each lesson should have everything you need. The lesson page will say otherwise if necessary.
