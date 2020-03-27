@@ -64,7 +64,8 @@ Lets break down the first test:
         assertThat(items[Item.DogCollar]).isEqualTo(3)
         assertThat(items[Item.Marbles]).isEqualTo(3)
         assertThat(items[Item.Cards]).isEqualTo(3)
-    }```
+    }
+```
 
 First we want to make sure we know what our baseline is. So at the beginning of the test, we make sure the shop has no items. This will allow us to keep track of the inventory state in case we need to debug later. Next we call `stockItems` passing in 3. This is the method we are testing. The rest of the code is here to check and make sure we get what we expected from calling `stockItems`.
 
