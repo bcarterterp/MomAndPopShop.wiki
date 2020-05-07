@@ -37,4 +37,4 @@ Let's put this information to the test. As you can see in the setup method we ha
         assertThat(items[Item.Cards]).isEqualTo(3)
     }
 ```
-
+As you can see we are using the when method to pass back the stock map when the Warehouse is asked for it. Take note that if any number other than 3 was passed into the getStock method of the warehouse, the code would crash. This is because you need to be very specific on what your mock is responding to. There are ways to get around this, but won't be covered until a later lesson.
