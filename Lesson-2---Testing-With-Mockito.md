@@ -11,7 +11,7 @@ Wrapping a dependency is a method we use in order to get around the things we ha
 Now that we can pass in any object that implements the `Warehouse` interface, we have more control over our tests. For instance we can make a new Warehouse in our tests, add the methods required of the interface, but then return anything we wanted. This can get a bit cumbersome if the warehouse needs to do different things for different tests. We would have to make a new type of warehouse for every type of new test functionality. Enter Mockito!
 
 # Mockito
-Mockito allows us to make a stub object based on a class or interface, and change it's functionality on the fly, without having to write a new class. It has a ton of functionality, but we will only be using a couple of pieces for this lesson. If you want to learn more, you should check out [the website] (https://site.mockito.org/). Here is a quick rundown:
+Mockito allows us to make a stub object based on a class or interface, and change it's functionality on the fly, without having to write a new class. It has a ton of functionality, but we will only be using a couple of pieces for this lesson. If you want to learn more, you should check out [the website](https://site.mockito.org/). Here is a quick rundown:
 
 Mockito.mock(class or interface) - This will make a stub object, of which you have complete control over how it responds (queue evil laughter)
 
